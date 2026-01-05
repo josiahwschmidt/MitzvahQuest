@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MitzvahQuest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="score-display">Score: 0</div>
+    </div>
+
+    <!-- Quiz Modal (Moved outside to overlay entire screen) -->
+    <div id="quiz-modal" class="hidden">
+        <div class="modal-content">
+            <h2 id="question-text">Question goes here?</h2>
+            <div id="answers-container">
+                <!-- Buttons will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Controls -->
+    <div id="controls-container">
+        <div id="dpad">
+            <div class="dpad-btn" id="btn-up">▲</div>
+            <div class="dpad-btn" id="btn-left">◀</div>
+            <div class="dpad-btn" id="btn-right">▶</div>
+            <div class="dpad-btn" id="btn-down">▼</div>
+        </div>
+        <div id="action-btn">A</div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+
+</html>
